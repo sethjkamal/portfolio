@@ -65,9 +65,9 @@ export default function App() {
         {
           logo: "/images/logos/regeneron.png",
           alt: "Regeneron logo",
-          title: "Regeneron – Data Engineer Intern",
+          title: "Regeneron Pharmaceuticals – Data Engineer Co-Op",
           titleColor: "text-indigo-300",
-          date: "Jun 2026 – Present • Co-Op",
+          date: "Jun 2026 – Dec 2026",
           points: [
             "Automated 31-page Pilot/Toxicology report generation and enhanced Reagent Templates using Python, SPY, and Seeq SDK, reducing manual effort and improving data consistency.",
             "Resolved Biobank issues involving queue management, status tracking, and partition mapping."
@@ -76,9 +76,9 @@ export default function App() {
         {
           logo: "/images/logos/eduverse.png",
           alt: "EduVerse logo",
-          title: "EduVerse – AI Engineer",
+          title: "EduVerse – AI Engineer Intern",
           titleColor: "text-pink-300",
-          date: "Aug 2025 – Oct 2025 • Internship",
+          date: "Aug 2025 – Oct 2025",
           points: [
             "Built an AI-powered project classifier for challenge submissions, automating ZIP-based categorization and recruiter scoring workflows.",
             "Enhanced 15+ AI learning modules by improving task structure and learning objectives."
@@ -87,9 +87,9 @@ export default function App() {
         {
           logo: "/images/logos/webbits.jpg",
           alt: "WebBits logo",
-          title: "WebBits – Entry-Level Software Developer",
+          title: "WebBits – Software Developer Intern",
           titleColor: "text-indigo-300",
-          date: "Jun 2025 – Sept 2025 • Internship",
+          date: "Jun 2025 – Sept 2025",
           points: [
             "Built and deployed 8+ secure APIs with AWS Lambda, API Gateway, Cognito, and DynamoDB for authentication, onboarding, and key workflows with error handling and OpenAPI docs.",
             "Developed Next.js/Tailwind apps with dashboards and portals for onboarding and signatures."
@@ -100,7 +100,7 @@ export default function App() {
           alt: "Zayan logo",
           title: "Zayan Soft Tech – AI & Python Intern",
           titleColor: "text-pink-300",
-          date: "May 2025 – Aug 2025 • Internship",
+          date: "May 2025 – Aug 2025",
           points: [
             "Developed a machine learning model in Google Colab to analyze customer behavior patterns, achieving 75% prediction accuracy through data preprocessing and model evaluation.",
             "Built an invoice management app using Electron, Node.js, and MongoDB with a custom GUI.",
@@ -111,7 +111,7 @@ export default function App() {
           alt: "Outamation logo",
           title: "Extern (Outamation) – AI-Powered Workflow Automation Extern",
           titleColor: "text-indigo-300",
-          date: "Mar 2025 – May 2025 • Externship",
+          date: "Mar 2025 – May 2025",
           points: [
             "Built a RAG pipeline with LlamaIndex and open-source models.",
             "Automated document processing using Python (text annotation, NLP, data extraction).",
@@ -234,8 +234,8 @@ export default function App() {
         Developed a Retrieval-Augmented Generation pipeline using LlamaIndex and open-source language models to enhance document-based question answering. Integrated Colab and a Slideshow walkthrough to demonstrate architecture, embedding flow, and retrieval logic in a practical context.
       </p>
       <div className="flex flex-wrap gap-3">
-        <a href="https://colab.research.google.com/drive/1KAsh7ByAS9_q-WccGi_noplwFT7WuG51?usp=sharing" target="_blank" rel="noopener noreferrer" className="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded text-sm">Google Colab</a>
-        <a href="https://docs.google.com/presentation/d/1bnpzDRatNcT1pWgyPsrD9huPUvcht80vi6tmLRyEIFE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded text-sm">Slides</a>
+        <a href="https://colab.research.google.com/drive/1KAsh7ByAS9_q-WccGi_noplwFT7WuG51?usp=sharing" target="_blank" rel="noopener noreferrer" className="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded text-sm">Pipeline</a>
+        <a href="https://docs.google.com/presentation/d/1bnpzDRatNcT1pWgyPsrD9huPUvcht80vi6tmLRyEIFE/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded text-sm">Results</a>
       </div>
     </motion.div>
 
@@ -247,16 +247,19 @@ export default function App() {
       transition={{ duration: 0.6 }}
       viewport={{ once: false, amount: 0.2 }}
     >
-      <h3 className="text-2xl font-semibold text-center text-pink-300 mb-4">Portfolio Website</h3>
+      <h3 className="text-2xl font-semibold text-center text-pink-300 mb-4">NYC Taxi Pipeline</h3>
       <img
-        src="/images/projects/portfolio.png"
+        src="/images/projects/nyctaxipipeline.png"
         alt="Portfolio Screenshot"
         className="w-full max-h-[400px] object-contain transition duration-300 ease-in-out hover:-translate-y-4 hover:scale-110 hover:shadow-2xl"
       />
       <p className="text-gray-300 text-base mt-4 mb-4">
-        Developed this fully responsive portfolio using React and Tailwind CSS. Features smooth animations and a modern, indigo-pink theme for both a personal/professional and unique aesthetic.
+        End-to-end ELT pipeline processing 3.47M+ trip records using AWS S3, Apache Spark, Iceberg, and Snowflake. Implemented automated data quality gates, quarantine routing, idempotent upserts (MERGE INTO), time travel, and Pytest validation before surfacing zone revenue and demand analytics in Snowflake.
       </p>
-      <a href="https://github.com/sethjkamal/portfolio" target="_blank" rel="noopener noreferrer" className="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2 rounded text-sm inline-block">GitHub</a>
+      <div className="flex flex-wrap gap-3">
+        <a href="https://github.com/sethjkamal/nyc-taxi-pipeline" target="_blank" rel="noopener noreferrer" className="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2 rounded text-sm inline-block">GitHub</a>
+        <a href="https://docs.google.com/document/d/1sWn1xcZQ8HB89ti39jrHrC9_SNZ8wc4XYbtxPObwUjA/edit?usp=sharing" target="_blank" rel="noopener noreferrer" className="bg-pink-600 hover:bg-pink-700 text-white px-4 py-2 rounded text-sm inline-block">Results</a>
+      </div>
     </motion.div>
   </div>
 
@@ -280,7 +283,7 @@ export default function App() {
     <div className="mb-6">
       <h3 className="text-xl font-semibold text-pink-300 mb-2">Frameworks & Libraries</h3>
       <p className="text-gray-300 text-base leading-relaxed">
-         React, Tailwind CSS, Framer Motion, Electron, Node.js, Express.js, Streamlit, LangChain, HuggingFace, LlamaIndex, Pandas, JUnit, Pytest, Postman.
+         Apache Spark (PySpark), React, Tailwind CSS, Framer Motion, Electron, Node.js, Express.js, Streamlit, LangChain, HuggingFace, LlamaIndex, Pandas, JUnit, Pytest, Postman.
       </p>
     </div>
 
@@ -294,7 +297,7 @@ export default function App() {
     <div>
       <h3 className="text-xl font-semibold text-pink-300 mb-2">Cloud & Databases</h3>
       <p className="text-gray-300 text-base leading-relaxed">
-        AWS Lambda, API Gateway, Amazon Cognito, DynamoDB (GSI), MongoDB, Serverless Framework, OpenAPI, Seeq SDK, Time-Series Analysis, MQTT.
+        AWS (S3, Lambda, API Gateway, Cognito, DynamoDB), Apache Iceberg, Snowflake, MongoDB, Serverless Framework, OpenAPI, Seeq SDK, Time-Series Analysis, MQTT.
       </p>
     </div>
   </motion.div>
@@ -411,7 +414,7 @@ export default function App() {
     {/* Resume Download */}
     <div className="text-center">
       <a
-        href="/Resume_0921.pdf"
+        href="/Resume_1216.pdf"
         download
         className="bg-pink-600 hover:bg-pink-700 text-white px-6 py-3 rounded text-sm inline-block transition-transform hover:-translate-y-1 hover:scale-105"
       >
@@ -425,7 +428,7 @@ export default function App() {
   <p className="text-sm sm:text-base">
     Copyright © 2025 Sethuram Jeevanandham Kamalakannan. All rights reserved.
   </p>
-  <p className="text-xs sm:text-sm mt-1 text-gray-500">Last updated September 2026</p>
+  <p className="text-xs sm:text-sm mt-1 text-gray-500">Last updated December 2026</p>
 </footer>
 
     </div>
